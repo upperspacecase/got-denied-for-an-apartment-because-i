@@ -1,0 +1,9 @@
+Changes applied:
+
+**Fix 1 — outcome-led headline:** Demoted the old problem statement to a small uppercase kicker above the H1, then wrote a new H1 promise: *"Get approved for your next apartment — without paystubs."* Kicker preserves the Reddit-OP resonance; H1 leads with the payoff.
+
+**Fix 2 — misleading logo strip:** Replaced the RealPage/Yardi/etc. logo grid in `LogoStrip.tsx` with the founder proof point the audit suggested: *"Built by a 1099 founder who got denied from 14 buildings in a row."* plus a one-line story. Kept the region and component name so the 4-region layout is intact.
+
+**Fix 3 — mechanism bullets:** Added a 5-item bullet list under the sub-headline spelling out what's in the report (12-month income statement, bank-verified deposits reconciled to tax returns, one-page landlord PDF, cover letter template, 24-hour delivery with money-back).
+
+Styling tokens, imports, component structure, and the Remotion player are untouched.

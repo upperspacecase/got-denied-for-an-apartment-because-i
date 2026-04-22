@@ -1,0 +1,15 @@
+Clean compile, 200 OK, all hero/CTA/logo/headline strings present in the rendered HTML, and `npm run build` produced a static prerender — Remotion bundled cleanly.
+
+**Summary**
+
+Built a minimal Next.js + TS + Tailwind MVP in the project root that tests the hypothesis "self-employed renters who got denied for lacking paystubs will convert on a landlord-ready income-report waitlist."
+
+Page structure (exactly the four allowed sections):
+1. **Hero** — `app/page.tsx`: headline mirroring the Reddit OP's exact rejection + loss-framed microcopy + single autofocused email field + one blue CTA (`components/EmailCapture.tsx`, stores to localStorage).
+2. **Remotion demo** — `components/DemoPlayer.tsx` embeds `<Player>` from `remotion/Demo.tsx`, a 6-second looping composition that types "Jordan Rivera / jordan@studio.co" into a Create Proof of Income form, clicks the button, runs a progress bar, and slides a one-page verified Income Report PDF in with $284k deposits, a 12-bar monthly chart, and source-doc attachments.
+3. **Logo strip** — `components/LogoStrip.tsx`, 6 PM-platform wordmarks (RealPage, Yardi, AppFolio, Zillow Rentals, ApartmentList, Apartments.com) with honest caption "Built for the income-verification flows landlords already use" (no fabricated press).
+4. **Footer** — 4 text links (Privacy, Terms, Contact, Twitter).
+
+Near-white `#F6F7F9` background, near-black `#0B0D12` text, single accent `#1E5BFF` used only on the CTA and inside the demo. Inter only. No emojis, no stock images, no forbidden sections.
+
+`npm run build` passes, `/` prerenders as static (49.2 kB route, 136 kB First Load JS). Dev server serves 200 OK with all key copy rendered.

@@ -1,0 +1,112 @@
+{
+  "status": "killed",
+  "killed_at_stage": 4,
+  "kill_reason": "The bottleneck is landlord policy, not a renter-side tool gap. Well-funded income-verification players (Truv, Plaid Income, The Guarantors) already exist and their growth is gated by landlord/PM adoption, not by renter UX. A new renter-facing 'income packet' product cannot force a landlord who demands W-2 paystubs to accept anything else \u2014 which is exactly the failure described in the post (bank statements + invoices were already rejected). The only renter-side 'solution' that actually unblocks the OP is a fake paystub generator, which is fraud and not a defensible product. No clear differentiator against incumbents that isn't 'convince landlords,' which is a sales/distribution problem, not a software problem a scrappy MVP can win.",
+  "stage_2": {
+    "customer": "US-based self-employed renters (1099 contractors, freelancers, solo founders, small-agency owners doing $80k\u2013$300k/yr) applying to market-rate apartments run by traditional property managers that require 2-3 months of W-2 paystubs. Think: the Reddit OP \u2014 runs 'my own thing,' has bank statements and invoices, not a corporate HR department, mid-20s to mid-40s, typically renting in competitive urban markets (NYC, LA, SF, Austin, Miami, Seattle).",
+    "where": "r/Entrepreneur, r/freelance, r/smallbusiness, r/digitalnomad, r/NYCapartments, r/AskNYC, r/LosAngeles housing threads, r/personalfinance self-employed threads, IndieHackers, Twitter/X #freelance, Upwork community forums.",
+    "pays_for": "Accounting/bookkeeping (QuickBooks Self-Employed $15/mo, Bench $299/mo), tax prep (Keeper, Collective $349/mo), business formation (Stripe Atlas, Doola), health insurance marketplaces, coworking memberships, liability insurance."
+  },
+  "stage_3": {
+    "real_posts": [
+      "https://reddit.com/r/Entrepreneur/comments/1snxnh1/got_denied_for_an_apartment_because_i_dont_have/"
+    ],
+    "urgent": "Apartment applications are time-boxed (48-72h holds, competing applicants). OP is actively going 'down a rabbit hole' right now \u2014 behavioral evidence of this-week urgency. Losing the unit means starting over and risking homelessness/temporary housing costs.",
+    "valuable": "A lost apartment application in a tight market = $50-$200 application fee sunk + 1-4 weeks of extended search + potential short-term rental premium ($2k-$5k extra) + moving timeline disruption. Over a renter's career, being 'unrentable' in premium markets caps housing options meaningfully."
+  },
+  "stage_4": {
+    "software": [
+      {
+        "name": "Truv",
+        "link": "https://truv.com",
+        "why_insufficient": "Landlord/PM-side API for income + employment verification. Covers 1099/self-employed via bank-connection flows, but adoption is landlord-gated \u2014 renter cannot unilaterally invoke it if the landlord's intake form demands paystubs."
+      },
+      {
+        "name": "Plaid Income",
+        "link": "https://plaid.com/products/income/",
+        "why_insufficient": "Same shape \u2014 excellent bank-linked income verification, but only works when the leasing platform has integrated it. Traditional landlords and many small PMs have not."
+      },
+      {
+        "name": "The Guarantors / Insurent / Jetty",
+        "link": "https://www.theguarantors.com",
+        "why_insufficient": "Lease guarantor/insurance product that lets non-W-2 renters qualify by paying a fee. Well-funded, widely accepted in major metros. This IS the existing solution to the exact problem \u2014 OP either doesn't know about it or the specific landlord doesn't accept it."
+      }
+    ],
+    "workarounds": [
+      "Offer 2-6 months prepaid rent upfront",
+      "Bring a co-signer / guarantor",
+      "Provide CPA letter + 2 years of tax returns + bank statements packet",
+      "Offer larger security deposit (2-3x)",
+      "Target self-employed-friendly landlords / individual owners instead of corporate PMs"
+    ],
+    "graveyard": "The 'paystub generator' category is littered with shady SEO sites (check-stub-maker.com-style) that are fraud-adjacent \u2014 they haven't 'died,' they just can't be built into a legitimate venture without becoming a fraud vector. Legitimate renter-side 'income packet' startups (e.g., various YC-era attempts at 'rental resumes') have repeatedly failed because landlords don't adopt new document formats; the winning motion has been landlord-side API integration (Truv, Plaid Income) rather than renter-side PDF tooling."
+  },
+  "stage_5": null,
+  "stage_6": null,
+  "app_name": "got_denied_for_an_apartment_because_i",
+  "summary": "Got denied for an apartment because I don't have paystubs",
+  "tech_stack": "Next.js + TypeScript + Tailwind CSS",
+  "id": "1snxnh1",
+  "title": "Got denied for an apartment because I don't have paystubs",
+  "url": "https://reddit.com/r/Entrepreneur/comments/1snxnh1/got_denied_for_an_apartment_because_i_dont_have/",
+  "source": "reddit",
+  "score": 94,
+  "num_comments": 151,
+  "_fallback_kill_stage": 4,
+  "_fallback_kill_reason": "The bottleneck is landlord policy, not a renter-side tool gap. Well-funded income-verification players (Truv, Plaid Income, The Guarantors) already exist and their growth is gated by landlord/PM adoption, not by renter UX. A new renter-facing 'income packet' product cannot force a landlord who demands W-2 paystubs to accept anything else \u2014 which is exactly the failure described in the post (bank statements + invoices were already rejected). The only renter-side 'solution' that actually unblocks the OP is a fake paystub generator, which is fraud and not a defensible product. No clear differentiator against incumbents that isn't 'convince landlords,' which is a sales/distribution problem, not a software problem a scrappy MVP can win.",
+  "_kill_report": "KILLS -- 2026-04-23\n\nTotal candidates evaluated: 105\nKilled: 105  |  Passed to MVP: 0\n\nBy stage:\n  Stage 1 (signal):       34 killed\n  Stage 2 (customer):     4 killed\n  Stage 3 (problem):      1 killed\n  Stage 4 (alternatives): 1 killed\n  Stage 5 (approach):     0 killed\n  Stage 6 (hypothesis):   0 killed\n",
+  "_total_evaluated": 105,
+  "_total_killed": 105,
+  "_fallback": true,
+  "_runners_up": [
+    {
+      "status": "killed",
+      "killed_at_stage": 3,
+      "kill_reason": "Problem fails both 'urgent' and 'valuable' tests. The author says they've been struggling 'for a while now' \u2014 this is chronic low-grade frustration, not a this-week deadline. No money on the line, no blocked work, no specific deal they'll lose. Cost is 'no traction / feels bad,' which the rubric explicitly names as a kill condition. Additionally, the customer segment (indie devs with zero traction asking general 'how do I market' questions) has near-zero willingness to pay \u2014 they're pre-revenue hobbyists looking for free advice, not buyers. The post is a vague solicitation of opinions, not a description of a specific broken workflow.",
+      "stage_2": {
+        "customer": "Solo indie developers shipping web apps or small games as side projects, pre-revenue or sub-$500 MRR, no existing audience, who have built multiple things but can't get past the 'launch to crickets' problem. Think: the r/SideProject poster with 3 GitHub repos, a Twitter with 47 followers, and a ProductHunt launch that got 8 upvotes.",
+        "where": "r/SideProject, r/indiehackers, r/SaaS, IndieHackers.com forums, #buildinpublic on Twitter/X, WIP.co, Makerlog, Product Hunt maker community, Hacker News Show HN",
+        "pays_for": "Thin wallet segment. A minority pay for: Twitter/X Premium ($8/mo), Buffer/Typefully ($15/mo) for scheduling, Beehiiv/Substack (free-to-$39) for newsletters, occasional Product Hunt boost packages. Most pay for nothing \u2014 they're optimizing for zero burn while searching for traction."
+      },
+      "stage_3": {
+        "real_posts": [
+          "https://reddit.com/r/SideProject/comments/1spnjkl/how_do_you_guys_even_promote_your_projects/"
+        ],
+        "urgent": "FAILED. Post language ('for a while now,' 'struggle the most,' 'curious how you guys are doing it') indicates chronic ambient frustration, not acute deadline pressure. No money on the line, no blocked work, no specific launch window. Author is asking for general advice, not hunting for a tool to try this week.",
+        "valuable": "FAILED. Cost is unquantified and reduces to 'no traction / feels bad.' No hours-per-week figure, no dollars lost, no specific deals missed. The rubric explicitly kills on 'feels bad / is annoying.' Indie devs in this segment typically have $0 marketing budget \u2014 the 'value' of solving this is capped by their ability to pay, which is near zero."
+      },
+      "stage_4": null,
+      "stage_5": null,
+      "stage_6": null,
+      "app_name": null,
+      "summary": null,
+      "tech_stack": null,
+      "id": "1spnjkl",
+      "title": "How do you guys even promote your projects?",
+      "url": "https://reddit.com/r/SideProject/comments/1spnjkl/how_do_you_guys_even_promote_your_projects/",
+      "source": "reddit",
+      "score": 83,
+      "num_comments": 117
+    },
+    {
+      "status": "killed",
+      "killed_at_stage": 2,
+      "kill_reason": "This is a knowledge/strategy gap, not a workflow or tooling problem. The poster is asking for tactical advice on a public forum \u2014 classic knowledge-seeking behavior, not product-demand behavior. Early-stage marketplace founders pay for content (Lenny's Newsletter, Reforge, Platform Revolution), consulting, or mentorship to solve cold-start \u2014 they don't buy software, because cold-start is inherently a manual GTM/hustle problem (concierge matching, hand-recruiting supply, constraining geography) that by definition can't be automated away without destroying the learning. Additionally, the need is highly idiosyncratic per marketplace (crowdshipping cold-start \u2260 food delivery cold-start \u2260 freelance cold-start), which fragments any potential product below viable market size. Willingness-to-pay for 'cold-start software' is effectively zero; the customer exists but is not a software buyer for this pain.",
+      "stage_2": {
+        "customer": "Pre-launch or <100-transaction solo/small-team founders building consumer P2P marketplaces (BlaBlaCar/Airbnb-style two-sided), typically technical, bootstrapped or pre-seed, who have already absorbed the 'pick one side' platitude and need tactical playbooks for manual supply acquisition",
+        "where": "HN, r/startups, r/Entrepreneur, r/SideProject, IndieHackers, Lenny's Slack, NFX Signal, Marketplace Builders Slack, Reforge alumni Slack, Twitter/X founder circles",
+        "pays_for": "Lenny's Newsletter ($15/mo), Reforge Marketplace course (~$2k), Platform Revolution / Matchmakers books ($20), Sharetribe hosting ($99+/mo), occasional consulting calls with ex-Uber/Airbnb operators ($300-500/hr)"
+      },
+      "stage_3": null,
+      "stage_4": null,
+      "stage_5": null,
+      "stage_6": null,
+      "id": "hn_47834213",
+      "title": "Ask HN: How to solve the cold start problem for a two-sided marketplace?",
+      "url": "https://news.ycombinator.com/item?id=47834213",
+      "source": "hackernews",
+      "score": 143,
+      "num_comments": 160
+    }
+  ]
+}

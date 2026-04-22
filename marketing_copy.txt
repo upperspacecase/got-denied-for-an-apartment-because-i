@@ -1,0 +1,17 @@
+HOOK: Get a landlord-ready income report in 24 hours — without a single paystub.
+
+SUBHEADLINE: Built for freelancers, 1099 contractors, and solo operators making $80–300k a year without an HR department to prove it.
+
+VALUE_PROP:
+- Pulls 24 months of bank deposits, 1099s, and tax returns into one verified PDF.
+- Formatted the way property managers expect: income summary up top, source documents attached.
+- Ready to send within 24 hours of signup.
+
+CTA: Build my income report
+
+SECONDARY_CTA: See a sample report
+
+OBJECTIONS:
+- "Will my landlord actually accept this?" — The format mirrors the income verification letters PMs already request, with bank statements, 1099s, and tax returns attached as source documents they can check line by line.
+- "Why not just hand them my bank statements?" — A pile of statements makes the leasing agent do the math and guess. A one-page verified summary with source docs attached gets read, not triaged.
+- "Isn't this just The Guarantors with extra steps?" — Guarantor services co-sign your lease for 60–100% of a month's rent, every lease. This proves you qualify on your own income — no co-signer, no recurring fee.

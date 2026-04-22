@@ -1,0 +1,14 @@
+SCORE: 6/10
+
+TOP 3 FIXES:
+1. **Fix the guarantee/waitlist mismatch.** Bullet 5 promises "Delivered in 24 hours or your money back," but the CTA is an email waitlist ("We'll email you when your report slot opens"). You can't promise a refund on a product nobody can buy yet. Either remove that bullet for now, or change the CTA button from "Build my income report" to "Get early access" and the confirmation to match — pick one reality.
+2. **Soften the headline to something you can actually deliver.** "Get approved for your next apartment" promises an outcome you don't control (the landlord does). Swap to something like "The income report landlords accept instead of paystubs." — same promise, honest, still differentiated, and it names the category you're creating.
+3. **Add one concrete believability anchor above the fold.** Right now there's zero proof: no testimonial, no landlord name, no founder credential, no "X reports delivered." Add a single line under the bullet list — e.g., a real quote from a 1099 renter who used it, or "Accepted by landlords on Zillow, Apartments.com, and StreetEasy listings" (only if true). Without this, the specificity reads as copywriter specificity, not real specificity.
+
+GREEN FLAGS:
+- Sharp, single promise in the H1 — no list of features masquerading as a headline.
+- Numbers are specific and believable on their own (12-month statement, $80–300k, 24 hours, one-page PDF).
+- ICP is named in the subhead ("1099 contractors, freelancers, solo operators… without an HR department") — the Reddit OP would recognize themselves instantly.
+- Deliverables bullets are concrete artifacts, not benefits ("one-page landlord PDF," "cover letter template") — reads like a real product, not vaporware.
+- CTA verb ties to the value ("Build my income report") instead of generic "Get started."
+- Clean, uncluttered layout — demo gets room to breathe, no feature-soup sections below the fold.

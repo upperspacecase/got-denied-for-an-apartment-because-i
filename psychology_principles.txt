@@ -1,0 +1,11 @@
+PRINCIPLE 1: Identifiable Victim Effect
+  Why it fits: This user just got rejected and feels invisible to property managers — the hero must mirror their exact story back ("Denied because you don't have paystubs?") so a 1099 contractor recognizes themselves in the first 3 seconds and converts on identity before logic.
+  How to apply: Open the hero with a verbatim quote from a real self-employed renter ("I make $140k. They still denied me.") plus a named face/avatar and "1099 contractor, Austin" — then put the single email field directly under that quote, not under the product description.
+
+PRINCIPLE 2: Loss Aversion
+  Why it fits: The pain is fresh — they've already lost at least one apartment — so framing the status quo as ongoing, compounding loss (not framing the product as a future gain) maps onto the emotion they arrived with and pushes them past "I'll bookmark this."
+  How to apply: Replace any gain-framed CTA ("Get approved faster") with loss-framed microcopy directly above the email input: "Every week you wait, landlords rent your shortlist to W-2 applicants." Button reads "Stop losing apartments" — not "Join waitlist."
+
+PRINCIPLE 3: Spark Effect
+  Why it fits: Trust in a brand-new unknown domain is near-zero, so the smallest possible ask is the only ask that will hit the signup signal — any multi-field form, phone number, or income disclosure will collapse the test.
+  How to apply: Single email field, single button, no password, no "tell us about your situation" dropdown, no phone. Autofocus the input on page load and put the field above the fold — everything else (FAQ, how-it-works, who-it's-for) lives below, after they've already converted.
